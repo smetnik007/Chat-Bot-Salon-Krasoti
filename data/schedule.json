@@ -1,0 +1,33 @@
+{
+  "_comment": "АДМИНИСТРАТОР: скорректируйте часы работы, выходные и состав мастеров под реальность салона. Бот предлагает только слоты из этого файла и только те, которых нет в data/state.json.",
+  "timezone": "Europe/Moscow",
+  "service_role_map": {
+    "Волосы": ["Стилист", "Колорист"],
+    "Ногти": ["Нейл-мастер"],
+    "Лицо": ["Косметолог"],
+    "Брови": ["Косметолог"],
+    "Ресницы": ["Косметолог"],
+    "default": []
+  },
+  "masters": [
+    {"id": "m4", "label": "Нейл-мастер #4", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m5", "label": "Нейл-мастер #5", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m6", "label": "Нейл-мастер #6", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "11:00", "end": "21:00", "break_start": "14:00", "break_end": "15:00", "slot_step": 30},
+    {"id": "m7", "label": "Стилист #7", "role": "Стилист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m8", "label": "Стилист #8", "role": "Стилист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m9", "label": "Колорист #9", "role": "Колорист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "11:00", "end": "21:00", "break_start": "14:00", "break_end": "15:00", "slot_step": 30},
+    {"id": "m10", "label": "Стилист #10", "role": "Стилист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m12", "label": "Нейл-мастер #12", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m16", "label": "Косметолог #16", "role": "Косметолог", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m17", "label": "Нейл-мастер #17", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m19", "label": "Нейл-мастер #19", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m21", "label": "Нейл-мастер #21", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "11:00", "end": "21:00", "break_start": "14:00", "break_end": "15:00", "slot_step": 30},
+    {"id": "m22", "label": "Косметолог #22", "role": "Косметолог", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m23", "label": "Нейл-мастер #23", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m24", "label": "Стилист #24", "role": "Стилист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m25", "label": "Колорист #25", "role": "Колорист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "11:00", "end": "21:00", "break_start": "14:00", "break_end": "15:00", "slot_step": 30},
+    {"id": "m27", "label": "Стилист #27", "role": "Стилист", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m29", "label": "Нейл-мастер #29", "role": "Нейл-мастер", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30},
+    {"id": "m30", "label": "Косметолог #30", "role": "Косметолог", "active": true, "workdays": [0,1,2,3,4,5,6], "start": "10:00", "end": "20:00", "break_start": "13:00", "break_end": "14:00", "slot_step": 30}
+  ]
+}
