@@ -1,4 +1,4 @@
-# ChatBotSalonKrasoti — Ирина, чат-бот салона красоты Lumi Beauty Studio
+# Chat Bot Salon Krasoti — Ирина, чат-бот салона красоты Lumi Beauty Studio
 
 **Виртуальный администратор салона красоты**, который общается с клиентами в сообществе ВКонтакте, отвечает на вопросы по базе знаний, подбирает реальные свободные слоты у свободных мастеров и записывает клиентов на услуги — с уведомлением администратора и выгрузкой журнала в Excel.
 
@@ -119,8 +119,8 @@ Excel для администратора  +  уведомление в ЛС В�
 
 ```powershell
 # 1. Клонировать репозиторий
-git clone https://github.com/smetnik007/ChatBotSalonKrasoti.git
-cd ChatBotSalonKrasoti
+git clone https://github.com/smetnik007/Chat-Bot-Salon-Krasoti.git
+cd Chat-Bot-Salon-Krasoti
 
 # 2. Зависимости
 python -m pip install -r requirements.txt
